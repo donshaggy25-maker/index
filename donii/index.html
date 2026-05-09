@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skywalker Agency | Video Editing + Photoshop</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      color: #e2e8f0;
+      background: #0f172a;
+    }
+   .hero {
+      background: radial-gradient(circle at top, #1e3a8a 0%, #0f172a 70%);
+      color: white;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      position: relative;
+      overflow: hidden;
+    }
+   .hero::after {
+      content: '';
+      position: absolute;
+      width: 200%; height: 200%;
+      background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="10" cy="10" r="0.5" fill="white" opacity="0.8"/><circle cx="80" cy="30" r="0.3" fill="white" opacity="0.6"/><circle cx="30" cy="70" r="0.4" fill="white" opacity="0.7"/></svg>');
+      animation: stars 60s linear infinite;
+    }
+    @keyframes stars { from {transform: translateY(0)} to {transform: translateY(-50%)} }
+   .container {
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+    h1 {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+   .tagline { color: #60a5fa; font-weight: 600; letter-spacing: 2px; font-size: 0.9rem; }
+    p {
+      font-size: 1.25rem;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+   .btn {
+      display: inline-block;
+      background: #3b82f6;
+      color: white;
+      padding: 16px 36px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.2s;
+      box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+    }
+   .btn:hover {
+      background: #2563eb;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
+    }
+    section { padding: 100px 20px; }
+   .services { background: #1e293b; }
+   .section-title {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 3rem;
+      font-weight: 700;
+    }
+   .service-grid,.pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+   .service,.price-card {
+      background: #0f172a;
+      padding: 2.5rem;
+      border-radius: 16px;
+      border: 1px solid #334155;
+    }
+   .service h3,.price-card h3 {
+      margin-bottom: 0.75rem;
+      color: #60a5fa;
+      font-size: 1.3rem;
+    }
+   .price { font-size: 2.2rem; font-weight: 800; margin: 1rem 0; }
+   .price span { font-size: 1rem; opacity: 0.7; font-weight: 400; }
+   .price-card ul { list-style: none; margin: 1.5rem 0; }
+   .price-card li { margin-bottom: 0.75rem; opacity: 0.9; }
+   .price-card li::before { content: '✓'; color: #3b82f6; margin-right: 8px; font-weight: 700; }
+   .featured { border: 2px solid #3b82f6; transform: scale(1.05); }
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+      max-width: 1100px;
+      margin: 2rem auto 0;
+    }
+    .work-item {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #334155;
+      transition: transform 0.2s;
+    }
+    .work-item:hover { transform: translateY(-4px); }
+    .work-item img { width: 100%; display: block; }
+    footer {
+      text-align: center;
+      padding: 3rem 20px;
+      background: #020617;
+      border-top: 1px solid #334155;
+      font-size: 0.9rem;
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2.5rem; }
+      p { font-size: 1.1rem; }
+     .featured { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="container">
+      <div class="tagline">SKYWALKER AGENCY</div>
+      <h1>Edits That Move. Designs That Stick.</h1>
+      <p>Video editing + Photoshop for brands and creators in East Africa. We cut your footage and polish your visuals so everything you post looks pro. Based in Medellín, serving Uganda & beyond.</p>
+      <a href="#pricing" class="btn">See Pricing in UGX</a>
+    </div>
+  </section>
+
+  <section class="services">
+    <h2 class="section-title">What We Do</h2>
+    <div class="service-grid">
+      <div class="service">
+        <h3>Video Editing</h3>
+        <p>Reels, YouTube, ads. Fast cuts, clean sound, captions, motion graphics. Built to hold attention.</p>
+      </div>
+      <div class="service">
+        <h3>Photoshop & Retouching</h3>
+        <p>Thumbnails, product photos, composites, color grading. Make your stills match your motion.</p>
+      </div>
+      <div class="service">
+        <h3>Content Packages</h3>
+        <p>Need both? We handle your full post-production: edited video + matching cover art, ads, and assets.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" style="background:#0f172a;">
+    <div class="container">
+      <h2 class="section-title">Recent Work</h2>
+      <p style="text-align:center;">Hospitality, tourism, events, education, travel & food brands.</p>
+      <div class="work-grid">
+        <div class="work-item"><img src="d1.jpg" alt="MEREHO Hotel Ad"></div>
+        <div class="work-item"><img src="d2.jpg" alt="World Tourism Day"></div>
+        <div class="work-item"><img src="d8.jpg" alt="Mental Health Event"></div>
+        <div class="work-item"><img src="d4.jpg" alt="Study in Europe"></div>
+        <div class="work-item"><img src="d5.png" alt="Travel Influencer"></div>
+        <div class="work-item"><img src="d7.jpg" alt="Food Design"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing" style="background:#1e293b;">
+    <h2 class="section-title">Simple Pricing</h2>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Short-Form Edit</h3>
+        <div class="price">50,000 <span>UGX /video</span></div>
+        <ul>
+          <li>Up to 60s Reels/TikTok</li>
+          <li>Captions + Sound Design</li>
+          <li>2 Revisions</li>
+          <li>48h Turnaround</li>
+        </ul>
+        <a href="#contact" class="btn" style="width:100%; text-align:center;">Order Now</a>
+      </div>
+            <div class="price-card">
+        <h3>Virtual Disc Joker  DROPS ( DJ )</h3>
+        <div class="price">5,000 <span>UGX /video</span></div>
+        <ul>
+          <li>Up to 10 WORDS </li>
+          <li>Captions + Sound Design</li>
+          <li>2 Revisions</li>
+          <li>VIDEO </li>
+        </ul>
+        <a href="#contact" class="btn" style="width:100%; text-align:center;">Order Now</a>
+      </div>
+      <div class="price-card featured">
+        <h3>Content Pack</h3>
+        <div class="price">180,000 <span>UGX /mo</span></div>
+        <ul>
+          <li>4 Short-Form Edits</li>
+          <li>4 Custom Thumbnails</li>
+          <li>Priority Support</li>
+          <li>Save 20,000 UGX</li>
+        </ul>
+        <a href="#contact" class="btn" style="width:100%; text-align:center;">Most Popular</a>
+      </div>
+  <div class="price-card featured">
+        <h3>Flyer designing</h3>
+        <div class="price">30,000 <span>UGX /image</span></div>
+        <ul>
+          <li>4 Short-Form Edits</li>
+          <li>4 Custom Thumbnails</li>
+          <li>Priority Support</li>
+          <li>Save 10,000 UGX</li>
+        </ul>
+        <a href="#contact" class="btn" style="width:100%; text-align:center;">Most Popular</a>
+      </div>
+    <div class="price-card featured">
+        <h3>ADEVRTSIMENT</h3>
+        <div class="price">50,000 <span>UGX /image/VIDEO</span></div>
+        <ul>
+          <li>4 Short-Form Edits</li>
+          <li>4 Custom Thumbnails</li>
+          <li>Priority Support</li>
+          <li>Save 10,000 UGX</li>
+        </ul>
+        <a href="#contact" class="btn" style="width:100%; text-align:center;">Most Popular</a>
+      </div>
+
+      <div class="price-card">
+        <h3>Photoshop Only</h3>
+        <div class="price">30,000 <span>UGX /image</span></div>
+        <ul>
+          <li>Thumbnails, Ads, Composites</li>
+          <li>Pro Retouching</li>
+          <li>Source Files Included</li>
+          <li>24h Turnaround</li>
+        </ul>
+        <a href="#contact" class="btn" style="width:100%; text-align:center;">Order Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="container" style="padding: 0 20px; text-align: center;">
+      <h2 class="section-title">Got footage or photos?</h2>
+      <p>Send us what you’ve got. We’ll send back a quote + timeline within 24h.</p>
+      <a href="https://wa.me/256782642021" class="btn">WhatsApp Us</a>
+    </div>
+  </section>
+<footer>
+    <p><strong>Skywalker Agency</strong> — Post-Production from Medellín to Kampala</p>
+    <p style="opacity:0.6; margin-top:0.5rem;">© 2026. Frames to pixels, we’ve got you.</p>
+  </footer>
+</body>
+</html> 
